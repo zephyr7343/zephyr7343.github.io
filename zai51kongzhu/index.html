@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51空丶梦幻丶果冻_51空丶梦幻丶果冻官网入口_梦幻果冻社区</title>
+<meta name="description" content="51空丶梦幻丶果冻是一个面向幻想生活与果冻美学的线上社区，汇集梦幻果冻手作、软糖风穿搭与灵感分享，提供社区入口与玩法介绍。">
+<meta name="keywords" content="51空丶梦幻丶果冻,梦幻果冻,果冻社区">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51空丶梦幻丶果冻">
+<meta property="og:description" content="51空丶梦幻丶果冻是梦幻果冻主题的线上社区，分享果冻手作、软糖美学与生活方式灵感。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7c5cff;
+  --brand-2:#ff7fb4;
+  --brand-3:#4ad6c4;
+  --ink:#1e1b36;
+  --ink-2:#4b4766;
+  --ink-3:#7a7696;
+  --bg:#f6f5ff;
+  --card:#ffffff;
+  --line:#e6e3f7;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(80,60,180,.10);
+  --shadow-hover:0 18px 42px rgba(80,60,180,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:999}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,245,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{color:var(--ink);-webkit-text-fill-color:var(--ink);font-weight:600}
+.navlist{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.navlist a{
+  padding:.5rem .7rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.navlist a:hover{background:#ece8ff;color:var(--brand)}
+.navlist a.active{background:linear-gradient(92deg,var(--brand),#9a7dff);color:#fff}
+.burger{
+  margin-left:auto;display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:3.6rem 0 3.2rem;
+  background:
+    radial-gradient(760px 380px at 12% -10%,rgba(124,92,255,.20),transparent 62%),
+    radial-gradient(680px 360px at 92% 8%,rgba(255,127,180,.20),transparent 62%),
+    radial-gradient(520px 300px at 60% 110%,rgba(74,214,196,.16),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.86rem;font-weight:700;
+  color:var(--brand);background:#efeaff;border:1px solid #ddd4ff;padding:.32rem .8rem;border-radius:999px;
+}
+h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 .5rem;letter-spacing:-.01em}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(92deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(92deg,var(--brand),#9b7cff);color:#fff;box-shadow:0 10px 24px rgba(124,92,255,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(124,92,255,.42)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#ddd4ff}
+.btn-ghost:hover{background:#f3efff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow);border:1px solid #e3dcff;aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;left:-6px;bottom:-22px;background:#fff;border-radius:16px;padding:.8rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;border:1px solid var(--line);
+  max-width:250px;
+}
+.float-card b{font-size:.9rem;display:block}
+.float-card small{color:var(--ink-3);font-size:.78rem}
+.dot{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--brand-2),var(--brand));display:grid;place-items:center;color:#fff;font-weight:800;flex:none}
+
+/* sections */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-tag{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.5rem 0 .6rem;line-height:1.35}
+h3{font-size:1.06rem;margin:0 0 .45rem}
+p{margin:0 0 .9rem;color:var(--ink-2)}
+.sec-head p{margin-bottom:0}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 4px 14px rgba(90,70,180,.06);
+  transition:transform .24s,box-shadow .24s,border-color .24s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#d5cbff}
+.card .ico{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin-bottom:.85rem;
+  background:linear-gradient(135deg,#f0ebff,#ffe9f3);font-size:1.15rem;color:var(--brand);
+}
+.card p{font-size:.94rem;margin-bottom:0}
+.card .meta{font-size:.82rem;color:var(--ink-3);margin-top:.8rem}
+
+/* featured image cards */
+.media-card{padding:0;overflow:hidden}
+.media-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.media-card:hover img{transform:scale(1.06)}
+.media-body{padding:1.1rem 1.2rem 1.25rem}
+.badge-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.6rem}
+.tag{font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;background:#f1ecff;color:var(--brand);border:1px solid #e0d6ff}
+.tag.pink{background:#ffeef6;color:#d6467f;border-color:#ffd6e6}
+.tag.teal{background:#e6faf6;color:#128b7c;border-color:#c8f0e8}
+.media-body p{font-size:.93rem}
+
+/* filter + search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:.75rem 2.4rem .75rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(124,92,255,.13)}
+.search-box::after{content:"⌕";position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:1.1rem;pointer-events:none}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:linear-gradient(92deg,var(--brand),#9b7cff);border-color:transparent;color:#fff;box-shadow:0 8px 18px rgba(124,92,255,.28)}
+.empty{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  background:#fff;border:1px dashed #d9d2f5;border-radius:var(--radius);
+}
+
+/* likes / fav */
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.36rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:#ffeef6;border-color:#ffc7de;color:#d6467f}
+.mini.saved{background:#eafaf7;border-color:#bfeee5;color:#0e8b7c}
+.mini.bump{animation:bump .35s ease}
+@keyframes bump{50%{transform:scale(1.14)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.2rem;
+  width:34px;height:34px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.95rem;
+  box-shadow:0 8px 18px rgba(124,92,255,.3);
+}
+.step h3{margin-top:.55rem}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:14px;padding:1.2rem;font-size:.95rem;color:var(--ink-2);
+}
+.quote b{display:block;margin-top:.7rem;font-size:.85rem;color:var(--brand)}
+.stars{color:#ffb43a;letter-spacing:.1em;font-size:.9rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{flex:none;width:26px;height:26px;border-radius:9px;background:#f1ecff;color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:.25s}
+.faq-item.open .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.94rem}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,#6f4ff2,#9a7bff 48%,#ff86b6);
+  color:#fff;border-radius:26px;padding:2.4rem 1.8rem;text-align:center;box-shadow:0 20px 44px rgba(110,80,220,.28);
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.92);max-width:60ch;margin:0 auto 1.4rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;max-width:520px;margin:0 auto}
+.cta-form input{
+  flex:1 1 220px;padding:.8rem 1.1rem;border-radius:999px;border:0;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid rgba(255,255,255,.7)}
+.cta-form button{padding:.8rem 1.5rem;border-radius:999px;border:0;background:#1e1b36;color:#fff;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s}
+.cta-form button:hover{background:#382f66;transform:translateY(-2px)}
+.form-msg{font-size:.88rem;margin-top:.8rem;color:#fff;min-height:1.2em}
+
+/* footer */
+footer.site{background:#1e1b36;color:#c9c4e6;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site a{color:#c9c4e6;font-size:.9rem;display:block;padding:.22rem 0;transition:.2s}
+footer.site a:hover{color:#fff}
+footer.site p{color:#a9a3cc;font-size:.9rem}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9a94c0;
+}
+.foot-logo{
+  font-weight:800;font-size:1.05rem;background:linear-gradient(92deg,#b8a4ff,#ff9dc4);
+  -webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:.6rem;
+}
+
+/* floaters */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:90;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;cursor:pointer;
+  display:grid;place-items:center;font-size:1.1rem;box-shadow:0 12px 26px rgba(124,92,255,.4);
+  opacity:0;visibility:hidden;transition:.28s;
+}
+.fab.show{opacity:1;visibility:visible}
+.fab:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:200;
+  background:#1e1b36;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 30px rgba(30,27,54,.35);opacity:0;visibility:hidden;transition:.28s;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(30,27,54,.55);z-index:300;display:grid;place-items:center;padding:1rem;
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:420px;width:100%;box-shadow:0 24px 60px rgba(30,27,54,.35);
+  transform:translateY(12px);transition:.25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.1rem;margin-bottom:.5rem}
+.modal p{font-size:.93rem}
+.modal-close{
+  margin-top:1rem;width:100%;padding:.7rem;border-radius:12px;border:0;cursor:pointer;
+  background:linear-gradient(92deg,var(--brand),#9b7cff);color:#fff;font-weight:700;font-family:inherit;
+}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual img{aspect-ratio:16/9}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .float-card{left:auto;right:10px;bottom:-18px}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .burger{display:flex}
+  .navlist{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem;
+    box-shadow:0 18px 30px rgba(80,60,180,.12);
+  }
+  .navlist.open{display:flex}
+  .navlist a{padding:.7rem .9rem;width:100%}
+  .g3,.g4,.g2,.steps,.quote-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.6rem}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+  .cta-band{padding:1.9rem 1.1rem;border-radius:20px}
+  .float-card{position:static;margin-top:.9rem;max-width:100%}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="51空丶梦幻丶果冻 首页">51空丶梦幻丶果冻<span>·梦幻果冻社区</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlist">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="navlist" id="navlist">
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#features">社区玩法</a></li>
+        <li><a href="#inspire">灵感图鉴</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#voice">成员口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 51空丶梦幻丶果冻 · 幻想生活社区</span>
+        <h1>在<em>51空丶梦幻丶果冻</em>里，把柔软的想象力冻成一颗糖</h1>
+        <p class="lead">51空丶梦幻丶果冻是一个围绕果冻质感与梦幻美学展开的线上社区。这里有果冻手作教程、软糖风配色方案、生活场景灵感与成员共创活动，让每一次记录都带一点弹润的甜。我们不追求复杂的门槛，只希望每个人都能找到属于自己的那一颗“梦幻果冻”。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#inspire">浏览灵感图鉴 →</a>
+          <a class="btn btn-ghost" href="#guide">查看入门指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,800+</b><span>果冻主题灵感条目</span></div>
+          <div class="stat"><b>46</b><span>城市线下共创活动</span></div>
+          <div class="stat"><b>4.8 / 5</b><span>成员满意度评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1571506165871-ee72a35bc9d4?auto=format&fit=crop&w=900&q=70" alt="半透明果冻质感的彩色甜点摆放在浅色桌面，呈现梦幻果冻美学" loading="eager" width="900" height="675">
+        <div class="float-card">
+          <span class="dot">◈</span>
+          <div><b>今日热门</b><small>果冻光影拍照 · 已加入收藏</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">About · 关于我们</span>
+        <h2>51空丶梦幻丶果冻，一个以“果冻质感”为语言的社区</h2>
+        <p>我们相信柔软的东西也能有力量。51空丶梦幻丶果冻从最初的一张果冻手作照片开始，逐渐长成一个集合了创作、记录、交流与共创的线上空间。这里的关键词始终是三个：通透、弹性、梦幻。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card reveal">
+          <div class="ico">🫧</div>
+          <h3>通透感的审美主张</h3>
+          <p>从果冻的折射光到软糖的半透明渐变，我们收集那些能让画面“透一口气”的色彩与材质。社区会定期整理配色卡、光线参考和拍摄位置建议，帮助新成员快速找到方向。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico">🎨</div>
+          <h3>人人可参与的共创</h3>
+          <p>在51空丶梦幻丶果冻，创作不是少数人的特权。每周的主题共创会给出一个简单命题，例如“一颗会发光的果冻”或“雨天里的透明甜”，你只需上传作品与一句心情，就能获得同好回应。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico">🌱</div>
+          <h3>克制而真诚的交流</h3>
+          <p>社区采用温和的评论机制与明确的社区公约，拒绝攀比与攻击。我们希望讨论围绕作品与感受本身，让梦幻果冻的柔软气质也延伸到你与他人的对话方式里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Features · 社区玩法</span>
+        <h2>在这里，你能做的四件小事</h2>
+        <p>51空丶梦幻丶果冻把社区拆成几个轻量的动作：看、做、聊、留。每个动作都对应一组专门的工具与内容，无论你是新手还是老手，都能找到顺手的入口。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card reveal">
+          <div class="ico">📷</div>
+          <h3>果冻摄影计划</h3>
+          <p>专属的拍摄挑战，提供布光示意图与参数建议，从窗边自然光到小台灯补光，手把手拍出透亮的梦幻果冻质感。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico">🍬</div>
+          <h3>手作配方库</h3>
+          <p>按难度分层的果冻手作流程，涵盖基础粉类比例、凝固时间与脱模技巧，附带常见失败原因对照表，方便反复练习。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico">💬</div>
+          <h3>灵感小组</h3>
+          <p>按兴趣分组的小型讨论区，你可以加入“软糖配色”“透明材质”“静物布景”等小组，与其他成员的创作笔记互相启发。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico">🏅</div>
+          <h3>月度精选</h3>
+          <p>每月由成员投票与编辑推荐共同产生精选作品，获得展示位与专题报道机会，让认真做小事的人被更多人看见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSPIRE + FILTER -->
+  <section id="inspire" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Gallery · 灵感图鉴</span>
+        <h2>浏览 51空丶梦幻丶果冻 的精选灵感</h2>
+        <p>下面的图鉴会持续更新。你可以用关键词搜索，或点击标签快速筛选，找到最贴近当下状态的梦幻果冻灵感。每条内容都可以点赞与收藏，你的偏好会帮助我们在之后优先推送同类方向。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索灵感内容</label>
+          <input id="searchInput" type="search" placeholder="搜索：配色、布景、手作、光线…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip on" data-filter="all">全部</button>
+          <button class="chip" data-filter="手作">手作</button>
+          <button class="chip" data-filter="配色">配色</button>
+          <button class="chip" data-filter="拍摄">拍摄</button>
+          <button class="chip" data-filter="灵感">灵感</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="galleryGrid">
+        <article class="card media-card reveal" data-tags="手作 配色">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=70" alt="粉色与乳白色的果冻甜点叠放在透明盘子中，展示梦幻果冻配色" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="badge-row"><span class="tag">手作</span><span class="tag pink">配色</span></div>
+            <h3>三层渐变果冻：乳白到蜜粉的过渡</h3>
+            <p>分三次注入、每次冷静等待十分钟，就能得到层次清晰的渐变。色彩上建议用蜜粉搭配大量乳白，让梦幻感来自通透而不是浓艳。</p>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="n">128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tags="拍摄 灵感">
+          <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=800&q=70" alt="逆光下透亮的果冻软糖，光影在桌面上形成柔和的折射光斑" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="badge-row"><span class="tag teal">拍摄</span><span class="tag">灵感</span></div>
+            <h3>逆光五分钟：把光影拍成主角</h3>
+            <p>让光源落在果冻后方偏上 45 度，稍微压低机位，就能得到漂亮的边缘透光。拍摄时把桌面清理干净，梦幻感一半来自光影，一半来自留白。</p>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="n">96</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tags="手作">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=70" alt="手作果冻模具与凝固中的半透明果冻，展示果冻制作过程" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="badge-row"><span class="tag">手作</span></div>
+            <h3>脱模不塌：温度与时机的三个细节</h3>
+            <p>模具提前过一遍凉水，凝固后先用温水短暂浸浴外壁，再轻轻放气。掌握好节奏，弹润的果冻才能完整呈现轮廓而不留气泡。</p>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="n">152</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tags="配色 灵感">
+          <img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?auto=format&fit=crop&w=800&q=70" alt="淡紫与薄荷色系的果冻色卡摆拍，柔和梦幻的配色组合" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="badge-row"><span class="tag pink">配色</span><span class="tag">灵感</span></div>
+            <h3>果冻色卡：雾紫 × 薄荷 × 蜜桃</h3>
+            <p>低饱和的雾紫打底，薄荷色提亮，再用蜜桃色做小面积点缀。这样的组合在自然光下会显得干净又有呼吸感，非常适合梦幻果冻主题的日常记录。</p>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="n">203</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tags="拍摄 手作">
+          <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=800&q=70" alt="浅色窗边摆台上的果冻甜品与玻璃器皿，窗光柔和通透" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="badge-row"><span class="tag teal">拍摄</span><span class="tag">手作</span></div>
+            <h3>窗边一小时：自然光下的静物布景</h3>
+            <p>上午九点到十点的侧光最柔和。用一块小白板在暗侧补光，能让果冻的边缘通透起来。布景只需两三件道具，玻璃器皿与浅色棉布就足够。</p>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="n">87</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tags="灵感 配色">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=800&q=70" alt="果冻质感的手作小物与柔和的粉紫色背景组合，激发灵感" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="badge-row"><span class="tag">灵感</span><span class="tag pink">配色</span></div>
+            <h3>把果冻做成桌面治愈角</h3>
+            <p>一枚透明摆件、一只软胶托盘、一小盏暖光，就能在书桌角落造出自己的梦幻果冻角落。它不是装饰，而是每天提醒自己放慢一点的仪式。</p>
+            <div class="actions">
+              <button class="mini like" type="button">♥ 喜欢 <span class="n">174</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的灵感内容，试试换成“手作”“配色”或“拍摄”这类关键词。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Guide · 入门指南</span>
+        <h2>四步加入 51空丶梦幻丶果冻</h2>
+        <p>不需要复杂的准备工作，也没有冗长的审核流程。按照下面的步骤，你大概只需要十分钟就能完成第一次创作发布，并开始与其他成员互相交流。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <h3>注册并完善资料</h3>
+          <p>填写昵称与一句自我介绍，说明你偏好的果冻方向——是手作、拍摄，还是配色与布景。资料越具体，我们推送的灵感就越贴近你。</p>
+        </article>
+        <article class="step reveal">
+          <h3>选定一个主题</h3>
+          <p>从每周主题共创中挑选一个，或者自拟命题。建议第一件作品从“一颗果冻”这样简单的题材开始，降低心理门槛，也更容易得到回应。</p>
+        </article>
+        <article class="step reveal">
+          <h3>记录与上传</h3>
+          <p>上传一到三张照片，写下一两句当下的感受。可以附上光线、时间、所用材料等信息，其他成员会更愿意在评论里和你聊细节。</p>
+        </article>
+        <article class="step reveal">
+          <h3>参与互动与共创</h3>
+          <p>在评论区留下真诚的具体建议，加入兴趣小组，参与月度精选投票。持续的小互动会让你的创作节奏慢慢稳定下来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICE -->
+  <section id="voice" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Voices · 成员口碑</span>
+        <h2>他们为什么留在 51空丶梦幻丶果冻</h2>
+        <p>以下反馈来自社区成员的公开分享，涵盖了不同阶段的创作者。他们加入的时间、兴趣方向各不相同，但都提到了同一件事：在这里，做一件小事是被认真对待的。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote reveal">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“以前拍果冻总是拍得很闷，来这里之后跟着逆光那篇教程试了一次，画面一下就透起来了。有人认真告诉你光要放哪里，这种感觉很好。”</p>
+          <b>— 苏眠眠 · 加入 8 个月</b>
+        </article>
+        <article class="quote reveal">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“配色小组是我每天都要看一眼的地方。雾紫和薄荷的搭配我用了整整一个月，被同事问了好几次。这里的人不卷，只是安安静静地分享。”</p>
+          <b>— 阿澈 · 加入 1 年</b>
+        </article>
+        <article class="quote reveal">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>“刚开始我连脱模都会塌，对照着配方库里的失败原因表一步步排查，第三周终于做出了完整的果冻。那种弹润的手感让人上瘾。”</p>
+          <b>— 小满 · 加入 5 个月</b>
+        </article>
+        <article class="quote reveal">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“我的作品被选进月度精选那次，评论区有十几条具体的建议，而不是随口夸一句。后来我才知道，这就是51空丶梦幻丶果冻的交流方式。”</p>
+          <b>— 林拾一 · 加入 1 年 3 个月</b>
+        </article>
+        <article class="quote reveal">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“周末带着材料去参加线下共创活动，大家围在一张长桌前各自做果冻，偶尔交换一句建议。那种松弛感，是我在别的地方没见过的。”</p>
+          <b>— 温言 · 加入 10 个月</b>
+        </article>
+        <article class="quote reveal">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>“作为一个完全不会拍照的人，我最喜欢的是这里不比较。你可以只上传一张照片加一句话，也会有人认真回复。尊重这件事，很珍贵。”</p>
+          <b>— 周周 · 加入 4 个月</b>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">FAQ · 常见问题</span>
+        <h2>关于 51空丶梦幻丶果冻 的常见疑问</h2>
+        <p>我们整理了新成员提问最多的问题。如果这里没有覆盖到你的疑问，可以在页面底部留下关键词，我们会把高频问题补充进来。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51空丶梦幻丶果冻 是一个什么样的社区？<span class="sign">+</span></button>
+          <div class="faq-a"><p>它是一个以果冻质感与梦幻美学为核心的线上创作社区，内容覆盖手作、配色、拍摄与布景等方面。你可以在这里记录作品、查阅教程，也可以加入兴趣小组与主题共创，与同好交流。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手没有基础，可以参与吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>完全可以。社区设有分难度的手作配方库和拍摄参数建议，入门指南也把第一步拆得很细。建议先从一颗简单的果冻开始，完成后再逐步尝试渐变、叠层和布景等进阶内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发布作品有数量或频率限制吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>没有硬性数量限制。我们更看重内容是否真诚，而不是刷量。每周一次主题共创会让你的创作节奏更稳定，也更利于在评论区积累反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与月度精选的评选？<span class="sign">+</span></button>
+          <div class="faq-a"><p>每月初会开启上个月的精选投票，所有成员都可以为喜欢的作品投票；同时编辑会根据作品的完成度与分享价值做补充推荐。入选作品会在首页展示并获得专题记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">社区对内容和评论有什么要求？<span class="sign">+</span></button>
+          <div class="faq-a"><p>我们鼓励具体、建设性的讨论，欢迎针对光线、比例、配色等细节提出建议。请避免人身评价和空泛的比较。社区公约中列出了完整的处理规则，共同维护柔和友好的交流氛围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下活动如何报名？<span class="sign">+</span></button>
+          <div class="faq-a"><p>线下共创活动会提前在社区内预告，说明城市、时间、所需材料与名额。报名成功后你会收到确认信息，活动当天只需带上材料与好心情即可。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>订阅 51空丶梦幻丶果冻 灵感周刊</h2>
+        <p>每周一封，包含三条精选果冻灵感、一条配色建议和一次主题共创预告。我们不用复杂的形式，只把真正值得看的内容送到你的收件箱。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱地址">
+          <button type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">51空丶梦幻丶果冻</div>
+        <p>一个以果冻质感为语言的幻想生活社区。我们收集柔软的颜色、通透的光和弹润的手感，把它们变成可以分享的日常。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">关于我们</a>
+        <a href="#features">社区玩法</a>
+        <a href="#inspire">灵感图鉴</a>
+        <a href="#guide">入门指南</a>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <a href="#inspire">果冻手作</a>
+        <a href="#inspire">配色参考</a>
+        <a href="#inspire">拍摄技巧</a>
+        <a href="#voice">成员口碑</a>
+      </div>
+      <div>
+        <h4>帮助与规则</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#guide">共建规范</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51空丶梦幻丶果冻 · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="fab" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">感谢你的关注</h3>
+    <p id="modalText">欢迎来到 51空丶梦幻丶果冻。分享你的果冻灵感，让更多人看见这份柔软的美感。</p>
+    <button class="modal-close" id="modalClose" type="button">好的，我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlist = document.getElementById('navlist');
+  burger.addEventListener('click', function(){
+    var open = navlist.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlist.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlist.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navlist.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === current); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var n = like.querySelector('.n');
+      var liked = like.classList.toggle('liked');
+      var num = parseInt(n.textContent, 10);
+      n.textContent = liked ? num + 1 : num - 1;
+      like.classList.remove('bump');
+      void like.offsetWidth;
+      like.classList.add('bump');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的灵感收藏夹' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .media-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent + ' ' + tags).toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(val)){
+      formMsg.style.color = '#ffe3ef';
+      formMsg.textContent = '请填写正确的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.style.color = '#fff';
+    formMsg.textContent = '订阅成功！下一封 51空丶梦幻丶果冻 灵感周刊将在周一早上送达。';
+    emailInput.value = '';
+  });
+
+  /* 弹窗（用于空状态/提示） */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 卡片悬停 + 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51空丶梦幻丶果冻",
+  "alternateName": "梦幻果冻社区",
+  "url": "https://example.com/",
+  "description": "51空丶梦幻丶果冻是一个面向幻想生活与果冻美学的线上社区，汇集梦幻果冻手作、软糖风配色与灵感分享。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51空丶梦幻丶果冻",
+  "url": "https://example.com/",
+  "description": "以果冻质感为语言的幻想生活社区，专注果冻手作、配色与拍摄灵感分享。",
+  "foundingDate": "2021",
+  "slogan": "把柔软的想象力冻成一颗糖"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "51空丶梦幻丶果冻是一个什么样的社区？",
+      "acceptedAnswer": {"@type": "Answer", "text": "它是一个以果冻质感与梦幻美学为核心的线上创作社区，内容覆盖手作、配色、拍摄与布景等方面。"}
+    },
+    {
+      "@type": "Question",
+      "name": "新手没有基础，可以参与吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以。社区设有分难度的手作配方库和拍摄参数建议，入门指南也把第一步拆得很细，建议从一颗简单的果冻开始。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何参与月度精选的评选？",
+      "acceptedAnswer": {"@type": "Answer", "text": "每月初开启上个月的精选投票，所有成员都可以为喜欢的作品投票，编辑也会根据作品的完成度与分享价值做补充推荐。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
